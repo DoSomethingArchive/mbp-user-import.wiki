@@ -1,6 +1,4 @@
-User Import
-====
-
+####Table of Contents
 - Introduction
 - Architecture
 - Setup
