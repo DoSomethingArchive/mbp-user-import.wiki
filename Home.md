@@ -12,4 +12,4 @@ Systems that consume user import messages:
   - Create MailChimp user
   - Create Mobile Commons user
 
-**[Introduction (Home)](https://github.com/DoSomething/mbp-user-import/wiki)**
+Next: **[Introduction (Home)](https://github.com/DoSomething/mbp-user-import/wiki)**
