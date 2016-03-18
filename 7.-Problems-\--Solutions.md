@@ -1,5 +1,5 @@
 **Problem**:
-> The rate that CSV files are gathered from the gmail account machines@dosomething.org exceeds the rate the files are being processed. The CSV files are "backing up".
+> The rate that CSV files are gathered from the gmail account machines@dosomething.org exceeds the rate the files are being processed. The CSV files are "backing up", the time to process the users and send communications is taking too long.
 
 **Solution**:
 > Ensure the rate that `mbc-user-import.php` is running matches the typical rate that files are arriving to the email account. The consumer application in the `user import` process can be triggered to run as soon as the producer application is complete via a Jenkins job or run independently as a timed job. In the case of a timed job, the time interval must be less than the producer application time period to prevent file processing backup.
