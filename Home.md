@@ -6,10 +6,10 @@ Delivery of the co-marketing CSV files are through email. A CSV file is sent as 
 
 Systems that consume user import messages:
 
-  - Entries in `mb-user` database via `mb-users-api` (mbc-userAPI-registration)
-  - Sending welcome email / SMS (mbc-transactional-email / mbc-registration-mobile)
-  - Create Drupal user
-  - Create MailChimp user
-  - Create Mobile Commons user
+  - User Entries in `mb-user` database via `mb-users-api` ([mbc-userAPI-registration]()) for digest messaging.
+  - Sending welcome email: ([mbc-transactional-email](https://github.com/DoSomething/mbc-userAPI-registration)) / SMS ([mbc-registration-mobile](https://github.com/DoSomething/mbc-registration-mobile))
+  - Create Drupal user: [mbc-user-import](https://github.com/DoSomething/mbc-user-import)
+  - Create MailChimp user: [mbc-registration-email](https://github.com/DoSomething/mbc-registration-email)
+  - Create Mobile Commons user: [mbc-registration-mobile](https://github.com/DoSomething/mbc-registration-mobile)
 
 Next: **[Table of Contents](https://github.com/DoSomething/mbp-user-import/wiki/1.-Table-of-Contents)**
